@@ -39,15 +39,13 @@
 
 ## Links
 
-- X: [@bugnarokdev](https://x.com/BugNaR0k)
-- Site: [bugnarok.dev](https://bugnarok.dev)
+- X: [@bugnarok](https://x.com/BugNaR0k)
 
 ## Contributions
 
 <div align="center">
   <img src="https://raw.githubusercontent.com/bugnarokdev/bugnarokdev/output/contrib-invader.svg" alt="BUGNAROK shooting the contribution grid" width="100%" />
   <br/>
-  <sub><a href="https://bugnarok.dev">Jouer sur bugnarok.dev</a></sub>
 </div>
 
 <br/>
