@@ -53,12 +53,12 @@ HTTP_UA = (
 # Brand
 BG = "#0a0a0a"
 BG_PANEL = "#080808"
-FRAME = "#ff6a00"
+FRAME = "#ff571a"
 FRAME_DIM = "#7a3200"
-TEXT = "#c8c8c8"
-TEXT_DIM = "#6a6a6a"
-TEXT_BRIGHT = "#f0f0f0"
-ORANGE = "#ff6a00"
+TEXT = "#ded6ca"
+TEXT_DIM = "#aaa39a"
+TEXT_BRIGHT = "#fff5e6"
+ORANGE = "#ff571a"
 ORANGE_HOT = "#ffb347"
 ORANGE_CORE = "#ff3d00"
 LEVEL_COLORS = {
@@ -66,7 +66,7 @@ LEVEL_COLORS = {
     1: "#3b1d00",
     2: "#7a3b00",
     3: "#c65600",
-    4: "#ff6a00",
+    4: "#ff571a",
 }
 FUTURE = "#101010"
 
@@ -91,7 +91,7 @@ PALETTE: dict[str, str | None] = {
     "M": "#482810",
     "U": "#6e3a12",
     "F": "#965c30",
-    "O": "#ff6a00",
+    "O": "#ff571a",
     "Q": "#ff5000",
     "Y": "#ffdc78",
     "C": "#ffaa32",
@@ -966,7 +966,7 @@ def build_svg(
   </g>
 
   {sample_banner}
-  <text x="{FRAME_PAD + 18}" y="{height - FRAME_PAD - 10}" class="foot">BNK // SYSTEM 001 // BZH</text>
+  <text x="{FRAME_PAD + 18}" y="{height - FRAME_PAD - 10}" class="foot">BugNaLABS // BRITTANY, FRANCE</text>
   <text x="{width - FRAME_PAD - 18}" y="{height - FRAME_PAD - 10}" class="foot" text-anchor="end">{n_targets} TARGETS</text>
 </svg>
 '''
