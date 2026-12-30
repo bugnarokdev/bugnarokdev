@@ -1,55 +1,48 @@
-<div align="center">
-  <img src="assets/banner.svg" alt="BUGNAROK: CHAOS ENGINEER" width="100%" />
-</div>
+<a href="https://bugnarok.com/"><img src="assets/banner.jpg" width="100%" alt="Bugnarok. Curiosity without a business plan." /></a>
 
-<br/>
+# Independent developer. Digital explorer.
 
-<div align="center">
-  <h1>BugNaRok</h1>
-  <p><code>&lt;/&gt; CHAOS ENGINEER</code></p>
-  <p>
-    Builder and chaos engineer from Brittany (BZH).<br/>
-    I work with Rust, TypeScript, Python, Wasm, Go, C++, Node.js, and Elixir: from web apps to self-hosted infra.
-  </p>
-  <p>
-    <img src="assets/badges/rust.svg" alt="Rust" />
-    <img src="assets/badges/sveltekit.svg" alt="SvelteKit" />
-    <img src="assets/badges/typescript.svg" alt="TypeScript" />
-    <img src="assets/badges/python.svg" alt="Python" />
-    <img src="assets/badges/wasm.svg" alt="Wasm" />
-    <img src="assets/badges/go.svg" alt="Go" />
-    <img src="assets/badges/cpp.svg" alt="C++" />
-    <img src="assets/badges/nodejs.svg" alt="Node.js" />
-    <img src="assets/badges/elixir.svg" alt="Elixir" />
-  </p>
-</div>
+I'm Bugnarok. Breton. First release: 1979. Still under active development. Gamer between commits.
 
-## Projects
+I build software, read other people's source code and run experiments on my own hardware. Sometimes a question takes three weeks to answer. Sometimes I buy the domain first.
 
-<ul>
-<li><strong><a href="">BUGNAROK</a></strong>: Personal landing and terminal.</li>
-<li>
-<p><strong>WaspSoC</strong>: The System-on-Chip for sovereign AI agents.</p>
-<p>WaspSoC is a sovereign, ultra-fast WebAssembly runtime for AI agents, written in 100% Rust. It replaces Docker, KVM and heavyweight container runtimes with WASI (WebAssembly System Interface, Preview 2): a fast, secure and economical substrate for running sovereign AI agents.</p>
-</li>
-<li><strong>Hubbl</strong>: Signal intelligence: editorial engine and public surface.</li>
-<li><strong>Mnemos</strong>: Sovereign memory for Hermes Agent.</li>
-<li><strong>ENS CCIP-Read resolver</strong>: Self-hosted CCIP-Read resolver for ENS, written in Rust.</li>
-</ul>
+[BugNaLABS](https://bugnarok.com/) · [Explorer](https://bugnarokdev.github.io/explore/) · [X / @BugNaR0k](https://x.com/BugNaR0k)
 
-## Links
+## Currently exploring
 
-- X: [@bugnarok](https://x.com/BugNaR0k)
+<!-- exploring:start -->
+- What happens between a keystroke and a rendered frame in a Rust editor?
+- Which resources should a WebAssembly guest be allowed to access by default?
+<!-- exploring:end -->
 
-## Contributions
+## Field research
 
-<div align="center">
-  <img src="https://raw.githubusercontent.com/bugnarokdev/bugnarokdev/output/contrib-invader.svg" alt="BUGNAROK shooting the contribution grid" width="100%" />
-  <br/>
-</div>
+- **[Inside Zed](https://github.com/bugnarokdev/inside-zed)** · Follow an edit through a Rust code editor, from text storage to the UI. I separate what the source shows from my own interpretations.
+- **[Internet Border Office](https://bugnarokdev.github.io/explore/investigations/001-internet-border-office/)** · An interactive investigation into the borders of the internet, with French and English editions.
 
-<br/>
+## The laboratory
 
-<div align="center">
-  <code>BNK // SYSTEM 001 // BZH</code>
-</div>
+| Project | Question |
+| :--- | :--- |
+| WaspSoC | How much isolation can a Rust runtime give an AI agent using WebAssembly and WASI? |
+| Hubbl | How do you turn overlapping news feeds into a readable editorial timeline? |
+| Mnemos | What should an AI agent remember between sessions, and who controls that memory? |
+| ENS CCIP-Read resolver | How can I serve offchain ENS records from my own infrastructure in Rust? |
+
+## Engineering stack
+
+![Rust](assets/badges/rust.svg)
+![WebAssembly](assets/badges/wasm.svg)
+![Go](assets/badges/go.svg)
+![C++](assets/badges/cpp.svg)
+![Python](assets/badges/python.svg)
+![TypeScript](assets/badges/typescript.svg)
+![SvelteKit](assets/badges/sveltekit.svg)
+![Node.js](assets/badges/nodejs.svg)
+![Elixir](assets/badges/elixir.svg)
+
+## Gamer between commits
+
+![Bugnarok shooting at my GitHub contribution grid](https://raw.githubusercontent.com/bugnarokdev/bugnarokdev/output/contrib-invader.svg)
+
+<p align="center"><code>BugNaLABS // BRITTANY, FRANCE</code></p>
